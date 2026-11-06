@@ -2,7 +2,7 @@
 Contributors: openwpclub
 Tags: woocommerce, inventory, stock, alerts, orders
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.1.4
 Stable tag: 1.2.0
 Requires PHP: 8.1
 License: Apache-2.0

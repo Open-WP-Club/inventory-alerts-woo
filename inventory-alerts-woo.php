@@ -13,8 +13,8 @@
  * Requires at least: 5.8
  * Requires PHP: 8.1
  * WC requires at least: 5.0
- * WC tested up to: 9.9
- * Tested up to: 7.1
+ * WC tested up to: 11.2.2
+ * Tested up to: 7.1.4
  */
 
 if (!defined('ABSPATH')) {
