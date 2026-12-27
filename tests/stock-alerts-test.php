@@ -7,11 +7,21 @@
 
 define('ABSPATH', dirname(__DIR__) . '/');
 
+function apply_filters($hook, $value) {
+    return $value;
+}
+
 class WC_Order {
     private $items;
+    private $status;
 
-    public function __construct($items) {
+    public function __construct($items, $status = 'processing') {
         $this->items = $items;
+        $this->status = $status;
+    }
+
+    public function get_status() {
+        return $this->status;
     }
 
     public function get_items($type = '') {
@@ -84,6 +94,10 @@ wia_test_assert_same(1.0, $projected, 'stock already reduced by WooCommerce must
 $order = new WC_Order(array(wia_test_item($product, 1), wia_test_item($product, 1)));
 $projected = wia_projected_stock_quantity($product, wia_pending_stock_quantities($order));
 wia_test_assert_same(-1.0, $projected, 'all lines using the same stock record must be included');
+
+$order = new WC_Order(array(wia_test_item($product, 1)), 'cancelled');
+$projected = wia_projected_stock_quantity($product, wia_pending_stock_quantities($order));
+wia_test_assert_same(1.0, $projected, 'a cancelled order must not deduct stock WooCommerce already restored');
 
 $unmanaged_out_of_stock = wia_test_product(88, null, false, false);
 wia_test_assert_same('out_of_stock', wia_stock_alert_type($unmanaged_out_of_stock, 0), 'manual out-of-stock products must alert');

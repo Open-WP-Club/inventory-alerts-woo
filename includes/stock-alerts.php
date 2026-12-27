@@ -47,6 +47,13 @@ function wia_pending_stock_quantities($order) {
         return $cache[$cache_key];
     }
 
+    // Cancelled, refunded and failed orders will not take stock: WooCommerce
+    // has already put back what they had, so there is nothing to deduct.
+    $status = method_exists($order, 'get_status') ? $order->get_status() : '';
+    if (in_array($status, apply_filters('wia_orders_without_stock_statuses', array('cancelled', 'refunded', 'failed', 'trash')), true)) {
+        return $pending_quantities;
+    }
+
     foreach ($order->get_items('line_item') as $item) {
         $product = $item->get_product();
         if (!$product || !$product->managing_stock()) {

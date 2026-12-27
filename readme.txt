@@ -3,7 +3,7 @@ Contributors: openwpclub
 Tags: woocommerce, inventory, stock, alerts, orders
 Requires at least: 5.8
 Tested up to: 7.1.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 Requires PHP: 8.1
 License: Apache-2.0
 License URI: https://www.apache.org/licenses/LICENSE-2.0
@@ -47,6 +47,9 @@ Set to 0 (default) to only show out of stock alerts. Set to any number to show a
 
 == Changelog ==
 
+= 1.2.1 =
+* Cancelled, refunded and failed orders no longer show their items as out of stock: WooCommerce has already put their stock back.
+
 = 1.2.0 =
 * Tested with WordPress 7.1.
 * Show the projected stock remaining while an order is being edited, so an item scanned from 1 to 0 is immediately marked as out of stock.
@@ -88,6 +91,9 @@ Set to 0 (default) to only show out of stock alerts. Set to any number to show a
 * Initial release
 
 == Upgrade Notice ==
+
+= 1.2.1 =
+Stops false out-of-stock alerts on cancelled, refunded and failed orders.
 
 = 1.2.0 =
 Adds projected-stock alerts while editing an order and compatibility verification for WordPress 7.1.

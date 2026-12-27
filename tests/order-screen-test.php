@@ -16,6 +16,7 @@ function add_action($hook, $callback, $priority = 10, $arguments = 1) {
     $wia_test_actions[$hook] = $callback;
 }
 function get_option($name, $default = false) { return $default; }
+function apply_filters($hook, $value) { return $value; }
 function __($text, $domain = '') { return $text; }
 function esc_html__($text, $domain = '') { return $text; }
 function esc_html($text) { return (string) $text; }
