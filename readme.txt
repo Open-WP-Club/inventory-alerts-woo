@@ -1,10 +1,10 @@
 === Inventory Alerts for WooCommerce ===
 Contributors: openwpclub
 Tags: woocommerce, inventory, stock, alerts, orders
-Requires at least: 5.8
+Requires at least: 6.8
 Tested up to: 7.1.4
 Stable tag: 1.2.1
-Requires PHP: 8.1
+Requires PHP: 8.2
 License: Apache-2.0
 License URI: https://www.apache.org/licenses/LICENSE-2.0
 

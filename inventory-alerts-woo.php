@@ -10,8 +10,8 @@
  * License URI: https://www.apache.org/licenses/LICENSE-2.0
  * Text Domain: inventory-alerts-for-woo
  * Domain Path: /languages
- * Requires at least: 5.8
- * Requires PHP: 8.1
+ * Requires at least: 6.8
+ * Requires PHP: 8.2
  * WC requires at least: 5.0
  * WC tested up to: 11.2.2
  * Tested up to: 7.1.4

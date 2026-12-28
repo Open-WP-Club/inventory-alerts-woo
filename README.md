@@ -36,9 +36,9 @@ Navigate to **WooCommerce > Settings > Products > Inventory** and scroll to the 
 
 ## Requirements
 
-- WordPress 5.8+ (tested through 7.1)
+- WordPress 6.8+ (tested through 7.1)
 - WooCommerce 5.0+
-- PHP 8.1+
+- PHP 8.2+
 
 ## Tests
 
