@@ -33,6 +33,14 @@ function wia_add_inventory_alert_settings($settings, $current_section) {
             'type' => 'checkbox',
             'default' => 'no',
         ),
+        array(
+            'title'    => __( 'Uninstall', 'inventory-alerts-for-woo' ),
+            'desc'     => __( 'Keep data when the plugin is deleted', 'inventory-alerts-for-woo' ),
+            'desc_tip' => __( 'When unticked, deleting the plugin from the Plugins screen also removes its settings and data.', 'inventory-alerts-for-woo' ),
+            'id'       => 'wia_keep_data',
+            'type'     => 'checkbox',
+            'default'  => 'no',
+        ),
         array('type' => 'sectionend', 'id' => 'wia_inventory_alerts_options'),
     );
 
