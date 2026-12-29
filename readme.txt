@@ -3,7 +3,7 @@ Contributors: openwpclub
 Tags: woocommerce, inventory, stock, alerts, orders
 Requires at least: 6.8
 Tested up to: 7.1.4
-Stable tag: 1.2.1
+Stable tag: 1.3.0
 Requires PHP: 8.2
 License: Apache-2.0
 License URI: https://www.apache.org/licenses/LICENSE-2.0
@@ -46,6 +46,11 @@ Set to 0 (default) to only show out of stock alerts. Set to any number to show a
 3. Settings in WooCommerce > Settings > Products > Inventory
 
 == Changelog ==
+
+= 1.3.0 =
+* New: a "Keep data when the plugin is deleted" setting. Tick it to keep the settings and data when the plugin is deleted; unticked, deleting it removes them as before.
+* Declares WooCommerce as a required plugin.
+* Plugin header completed: requirements, licence and links.
 
 = 1.2.1 =
 * Cancelled, refunded and failed orders no longer show their items as out of stock: WooCommerce has already put their stock back.
