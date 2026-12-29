@@ -12,6 +12,7 @@
  * Domain Path: /languages
  * Requires at least: 6.8
  * Requires PHP: 8.2
+ * Requires Plugins: woocommerce
  * WC requires at least: 5.0
  * WC tested up to: 11.2.2
  * Tested up to: 7.1.4
