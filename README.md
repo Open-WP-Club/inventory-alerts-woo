@@ -67,4 +67,4 @@ Clearly labelled promotional campaigns, separate from our supporters.
 
 ## License
 
-Apache License 2.0 - see [LICENSE](LICENSE) for details.
+GPL v2 or later - see [LICENSE](LICENSE) for details.

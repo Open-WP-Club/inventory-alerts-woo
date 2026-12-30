@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<ruleset name="inventory-alerts-for-woo">
+	<description>Coding standard for inventory-alerts-for-woo: the shared Open WP Club rules.</description>
+
+	<file>inventory-alerts-woo.php</file>
+	<file>uninstall.php</file>
+	<file>includes</file>
+
+	<rule ref="OpenWPClub"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="inventory-alerts-for-woo"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="wia"/>
+				<element value="inventory_alerts_for_woo"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>
