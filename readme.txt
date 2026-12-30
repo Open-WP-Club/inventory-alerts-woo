@@ -5,8 +5,8 @@ Requires at least: 6.8
 Tested up to: 7.1.4
 Stable tag: 1.3.0
 Requires PHP: 8.2
-License: Apache-2.0
-License URI: https://www.apache.org/licenses/LICENSE-2.0
+License: GPL v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Display low stock and out of stock alerts on the WooCommerce order edit page.
 

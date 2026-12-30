@@ -1,0 +1,43 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Class WC_Order not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/order-screen.php
+
+		-
+			message: '#^Function wc_get_order not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: includes/order-screen.php
+
+		-
+			message: '#^Property WP_Screen\:\:\$post_type \(string\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: includes/order-screen.php
+
+		-
+			message: '#^Call to method get_id\(\) on an unknown class WC_Order\.$#'
+			identifier: class.notFound
+			count: 2
+			path: includes/stock-alerts.php
+
+		-
+			message: '#^Call to method get_items\(\) on an unknown class WC_Order\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/stock-alerts.php
+
+		-
+			message: '#^Call to method get_status\(\) on an unknown class WC_Order\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/stock-alerts.php
+
+		-
+			message: '#^Class WC_Order not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/stock-alerts.php

@@ -9,17 +9,17 @@
  */
 
 // Exit if not called by WordPress
-if (!defined('WP_UNINSTALL_PLUGIN')) {
-    exit;
+if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
+	exit;
 }
 
 // Keep everything when the site owner chose to keep the data.
-if ('yes' === get_option('wia_keep_data')) {
-    return;
+if ( 'yes' === get_option( 'wia_keep_data' ) ) {
+	return;
 }
 
 // Delete plugin options
-delete_option('wia_stock_threshold');
-delete_option('wia_hide_alerts');
+delete_option( 'wia_stock_threshold' );
+delete_option( 'wia_hide_alerts' );
 
-delete_option('wia_keep_data');
+delete_option( 'wia_keep_data' );

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpcs-baseline version="3.13.6">
+<violation file="includes/order-screen.php" sniff="Generic.CodeAnalysis.UnusedFunctionParameter.Found" signature="fcf54616d91382dc9df2d63f0bd1c68ef1602e68"/>
+<violation file="includes/order-screen.php" sniff="Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed" signature="8e6348b87d1da91a5aae5da728fd8c7d1a9a2fbd"/>
+<violation file="includes/order-screen.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="1c6cd2af7fff24d723c0445dabc3bd6b791690c5"/>
+<violation file="includes/order-screen.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="27f9606cfaf22e9ffb2fea71e975508b727ea11f"/>
+<violation file="includes/order-screen.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="443d307a7654873e55c23ea67df242d6fc5eca7b"/>
+<violation file="includes/order-screen.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="553d7262bc73eebe455c5a8dd4de282113c04a07"/>
+<violation file="includes/order-screen.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="8e6348b87d1da91a5aae5da728fd8c7d1a9a2fbd"/>
+<violation file="includes/order-screen.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="c89fa46ad5382604618aa849a2e29e7458f259e7"/>
+<violation file="includes/order-screen.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="fcf54616d91382dc9df2d63f0bd1c68ef1602e68"/>
+<violation file="includes/order-screen.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/order-screen.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="6354be3c71507308bfdb1c1bc4529474d604dc73"/>
+<violation file="includes/settings.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="6b44aa408b9c89bec42ab8525a49b93e5433ad04"/>
+<violation file="includes/settings.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="0857e5acdf8caaa028bb549ae916ccd6cf6f01b5"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="22433ec410f9b646a2001f21f0036dc500050976"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="78125a0072caffe2050429a5cbd209f53215d926"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="96dff2c366da3f4c40eb9df498c8537579443668"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="cdd43111534a8a3fe274d658fd9a574b94d227bc"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="e53d26d4bc5aaeb0d592d2936010f4cabe7df4df"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="fd41df1664bf860de2df4fabeac8a4a8717da142"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound" signature="56a56d5c7f774f0ae0f969a17f9d69d1607e798e"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="911ba7f48c90c95a251f1ac6d03c527b852bf1bc"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="bc2cddfb7ac4833f54ccc915b7044034937c3d19"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="ce07f042c0421e6bb40a47f21878afacfebb97e9"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="d4100271dc5cdcbfd7bbdf773042c92c2b53f9bc"/>
+<violation file="includes/stock-alerts.php" sniff="WordPress.PHP.YodaConditions.NotYoda" signature="e9ba791ae7debad2eb191e9d0af9f0491509f33c"/>
+<violation file="inventory-alerts-woo.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="022fbe69d4363586ac38c49947c3b46511ba86f7"/>
+<violation file="inventory-alerts-woo.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="3cc6c4344326f659469260bbd7fa52b96f3e15f9"/>
+<violation file="inventory-alerts-woo.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="4790cf5179ef18c6805d447a5c2b0115ae55ad41"/>
+<violation file="inventory-alerts-woo.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="78b021b6c29cbc486a2685ae68a194d3f7ccfa34"/>
+<violation file="inventory-alerts-woo.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="e79ec7d1e90f8e891cded15927a9fdcebe1f7bed"/>
+<violation file="inventory-alerts-woo.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="e79fa820bfe7ce5e97ba1f37ee7292d7b15fdee7"/>
+<violation file="inventory-alerts-woo.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="uninstall.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+</phpcs-baseline>
+
